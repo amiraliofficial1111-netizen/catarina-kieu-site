@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Catarina Kiều — Illuminati Snake's Head: Skull &amp; Bones</title>
+  <title>Catarina Kiều - Illuminati Snake's Head: Skull &amp; Bones</title>
   <meta name="description" content="An exploration of history, symbolism & spirituality. Discover the six-part series by Catarina Kiều." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Cinzel:wght@400;500;600&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=vi2" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Cinzel:wght@500;600&family=Source+Sans+3:wght@400;500;600&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Cinzel:wght@500;600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Cinzel:wght@500;600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="styles.css?v=lang1" />
+  <link rel="preload" as="image" href="assets/hero-bg.webp" type="image/webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/book-hero-cover.webp" type="image/webp" fetchpriority="high" />
 
 </head>
 <body data-page="home">
@@ -90,14 +94,21 @@
         </a>
       </nav>
 
-      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="lang.label">
-        <svg class="lang-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/>
-          <path d="M3.5 12h17M12 3c2.8 2.6 4.2 5.7 4.2 9s-1.4 6.4-4.2 9c-2.8-2.6-4.2-5.7-4.2-9S9.2 5.6 12 3z" stroke="currentColor" stroke-width="1.5"/>
-        </svg>
-        <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
-        <span class="lang-sep" aria-hidden="true">|</span>
-        <button type="button" class="lang-btn" data-lang="vi" aria-pressed="false">VI</button>
+      <div class="lang-switch">
+        <button type="button" class="lang-toggle" aria-expanded="false" aria-haspopup="listbox" aria-label="Language" data-i18n-aria="lang.label">
+          <svg class="lang-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M3.5 12h17M12 3c2.8 2.6 4.2 5.7 4.2 9s-1.4 6.4-4.2 9c-2.8-2.6-4.2-5.7-4.2-9S9.2 5.6 12 3z" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </button>
+        <ul class="lang-menu" role="listbox" hidden>
+          <li role="none">
+            <button type="button" class="lang-option" data-lang="en" role="option" aria-selected="true">English</button>
+          </li>
+          <li role="none">
+            <button type="button" class="lang-option" data-lang="vi" role="option" aria-selected="false">Tiếng Việt</button>
+          </li>
+        </ul>
       </div>
 
       <a href="about-the-book/" class="btn btn-nav btn-nav-desktop">
@@ -144,7 +155,7 @@
         </div>
 
         <div class="hero-book reveal-book">
-          <img src="assets/book-hero-cover.png?v=2" alt="Illuminati Snake's Head: Skull &amp; Bones book cover" data-i18n-alt="hero.bookAlt" width="925" height="1337" />
+          <img decoding="async" fetchpriority="high" src="assets/book-hero-cover.webp" alt="Illuminati Snake's Head: Skull &amp; Bones book cover" data-i18n-alt="hero.bookAlt" width="840" height="1214" />
         </div>
       </div>
     </section>
@@ -249,7 +260,7 @@
 
       <div class="featured-inner">
         <div class="featured-visual">
-          <img src="assets/book-featured-clean.png" alt="Illuminati Snake's Head front and back covers" data-i18n-alt="featured.imgAlt" />
+          <img loading="lazy" decoding="async" src="assets/book-featured-clean.webp" alt="Illuminati Snake's Head front and back covers" data-i18n-alt="featured.imgAlt" />
         </div>
         <div class="featured-divider" aria-hidden="true"></div>
         <div class="featured-copy">
@@ -257,7 +268,7 @@
           <h2 data-i18n="featured.title">Illuminati Snake's Head: Skull &amp; Bones</h2>
           <p class="featured-sub" data-i18n="featured.sub">Book One in the Six-Part Series</p>
           <p data-i18n="featured.body">
-            A blend of historical intrigue, cultural narrative, and spiritual exploration —
+            A blend of historical intrigue, cultural narrative, and spiritual exploration - 
             inviting readers to learn through a different lens, shaped by the author's research
             and personal perspectives.
           </p>
@@ -307,7 +318,7 @@
           </svg>
 
           <div class="portrait-frame">
-            <img src="assets/author.jpg" alt="Portrait of Catarina Kiều" data-i18n-alt="author.imgAlt" />
+            <img loading="lazy" decoding="async" src="assets/author.webp" alt="Portrait of Catarina Kiều" data-i18n-alt="author.imgAlt" />
           </div>
 
           <svg class="lotus-deco-svg lotus-deco-svg--bottom" viewBox="0 0 160 70" fill="none" aria-hidden="true">
@@ -334,7 +345,7 @@
           <p data-i18n="author.bio" data-i18n-html>
             Vietnamese-born author Catarina Kiều writes at the crossroads of history, symbolism,
             and spiritual seeking. Drawing on a life lived between cultures, she explores how
-            identity, ancestry, and the silent language of emblems shape the stories we inherit —
+            identity, ancestry, and the silent language of emblems shape the stories we inherit - 
             and the ones we choose to rewrite. With the six-part
             <em>Illuminati Snake's Head</em> series, she offers a thoughtful journey for readers
             who want more than answers: a deeper way of asking.
@@ -342,7 +353,7 @@
         </div>
 
         <div class="author-art" aria-hidden="true">
-          <img src="assets/author-boat.jpg" alt="" />
+          <img loading="lazy" decoding="async" src="assets/author-boat.webp" alt="" />
         </div>
       </div>
     </section>
@@ -415,7 +426,7 @@
           <svg class="series-flourish" viewBox="0 0 48 24" aria-hidden="true"><path fill="#d4af37" d="M46 12c-8-1-14-6-18-10-1 6-4 9-8 10 4 1 7 4 8 10 4-4 10-9 18-10z"/><circle cx="16" cy="12" r="2.2" fill="#d4af37"/></svg>
           <div class="series-heading-text">
             <h2 data-i18n="series.title">The Six-Part Series</h2>
-            <p data-i18n="series.sub">A broader exploration of history, symbols, and spiritual beliefs — unfolding across six connected books.</p>
+            <p data-i18n="series.sub">A broader exploration of history, symbols, and spiritual beliefs - unfolding across six connected books.</p>
           </div>
           <svg class="series-flourish series-flourish--flip" viewBox="0 0 48 24" aria-hidden="true"><path fill="#d4af37" d="M46 12c-8-1-14-6-18-10-1 6-4 9-8 10 4 1 7 4 8 10 4-4 10-9 18-10z"/><circle cx="16" cy="12" r="2.2" fill="#d4af37"/></svg>
         </div>
@@ -423,7 +434,7 @@
         <div class="series-grid">
           <article class="series-book series-book--active">
             <div class="series-cover-wrap">
-              <img src="assets/book-hero-cover.png?v=2" alt="Book One — Illuminati Snake's Head: Skull &amp; Bones" data-i18n-alt="series.book1Alt" />
+              <img loading="lazy" decoding="async" src="assets/book-hero-cover.webp" alt="Book One - Illuminati Snake's Head: Skull &amp; Bones" data-i18n-alt="series.book1Alt" />
               <span class="book-ribbon" data-i18n="series.book1">Book One</span>
             </div>
             <h3 data-i18n="series.book1Title">Illuminati Snake's Head: Skull &amp; Bones</h3>
@@ -501,10 +512,10 @@
     <!-- ===== READER + FAQ ===== -->
     <section class="experience" id="experience">
       <div class="exp-lotus exp-lotus--left" aria-hidden="true">
-        <img src="assets/lotus-pink.jpg" alt="" />
+        <img loading="lazy" decoding="async" src="assets/lotus-pink.webp" alt="" />
       </div>
       <div class="exp-lotus exp-lotus--right" aria-hidden="true">
-        <img src="assets/lotus-pink.jpg" alt="" />
+        <img loading="lazy" decoding="async" src="assets/lotus-pink.webp" alt="" />
       </div>
 
       <div class="experience-inner">
@@ -572,11 +583,11 @@
             </details>
             <details class="faq-item">
               <summary><span data-i18n="faq.q3">Will there be more books in the series?</span></summary>
-              <p data-i18n="faq.a3">Yes — five additional connected volumes are planned, continuing the broader exploration across history, symbols, and spiritual beliefs.</p>
+              <p data-i18n="faq.a3">Yes - five additional connected volumes are planned, continuing the broader exploration across history, symbols, and spiritual beliefs.</p>
             </details>
             <details class="faq-item">
               <summary><span data-i18n="faq.q4">Who is the intended reader for this book?</span></summary>
-              <p data-i18n="faq.a4">Curious readers drawn to history, culture, symbolism, and spiritual inquiry — whether newcomers or seasoned seekers.</p>
+              <p data-i18n="faq.a4">Curious readers drawn to history, culture, symbolism, and spiritual inquiry - whether newcomers or seasoned seekers.</p>
             </details>
           </div>
         </div>
@@ -589,10 +600,10 @@
     <div class="footer-bg" aria-hidden="true"></div>
 
     <div class="footer-lotus footer-lotus--left" aria-hidden="true">
-      <img src="assets/lotus-pink.jpg" alt="" />
+      <img loading="lazy" decoding="async" src="assets/lotus-pink.webp" alt="" />
     </div>
     <div class="footer-lotus footer-lotus--right" aria-hidden="true">
-      <img src="assets/lotus-pink.jpg" alt="" />
+      <img loading="lazy" decoding="async" src="assets/lotus-pink.webp" alt="" />
     </div>
 
     <div class="footer-inner">
@@ -644,7 +655,7 @@
     <div class="footer-ornament" aria-hidden="true"></div>
   </footer>
 
-  <script src="i18n.js?v=vi2"></script>
-  <script src="script.js?v=vi2"></script>
+  <script src="i18n.js?v=lang1" defer></script>
+  <script src="script.js?v=lang1" defer></script>
 </body>
 </html>

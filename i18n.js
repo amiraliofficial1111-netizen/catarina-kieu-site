@@ -1,12 +1,12 @@
 (() => {
   const translations = {
     en: {
-      "meta.title": "Catarina Kiều — Illuminati Snake's Head: Skull & Bones",
-      "meta.title.home": "Catarina Kiều — Illuminati Snake's Head: Skull & Bones",
-      "meta.title.book": "About the Book — Catarina Kiều",
-      "meta.title.author": "About the Author — Catarina Kiều",
-      "meta.title.series": "Explore the Series — Catarina Kiều",
-      "meta.title.contact": "Contact — Catarina Kiều",
+      "meta.title": "Catarina Kiều - Illuminati Snake's Head: Skull & Bones",
+      "meta.title.home": "Catarina Kiều - Illuminati Snake's Head: Skull & Bones",
+      "meta.title.book": "About the Book - Catarina Kiều",
+      "meta.title.author": "About the Author - Catarina Kiều",
+      "meta.title.series": "Explore the Series - Catarina Kiều",
+      "meta.title.contact": "Contact - Catarina Kiều",
       "meta.desc": "An exploration of history, symbolism & spirituality. Discover the six-part series by Catarina Kiều.",
 
       "nav.home": "Home",
@@ -39,19 +39,19 @@
       "featured.label": "Featured Book",
       "featured.title": "Illuminati Snake's Head: Skull & Bones",
       "featured.sub": "Book One in the Six-Part Series",
-      "featured.body": "A blend of historical intrigue, cultural narrative, and spiritual exploration — inviting readers to learn through a different lens, shaped by the author's research and personal perspectives.",
+      "featured.body": "A blend of historical intrigue, cultural narrative, and spiritual exploration - inviting readers to learn through a different lens, shaped by the author's research and personal perspectives.",
       "featured.cta": "Get Your Copy",
       "featured.imgAlt": "Illuminati Snake's Head front and back book covers",
 
       "author.title": "Meet Catarina Kiều",
-      "author.bio": "Vietnamese-born author Catarina Kiều writes at the crossroads of history, symbolism, and spiritual seeking. Drawing on a life lived between cultures, she explores how identity, ancestry, and the silent language of emblems shape the stories we inherit — and the ones we choose to rewrite. With the six-part <em>Illuminati Snake's Head</em> series, she offers a thoughtful journey for readers who want more than answers: a deeper way of asking.",
+      "author.bio": "Vietnamese-born author Catarina Kiều writes at the crossroads of history, symbolism, and spiritual seeking. Drawing on a life lived between cultures, she explores how identity, ancestry, and the silent language of emblems shape the stories we inherit - and the ones we choose to rewrite. With the six-part <em>Illuminati Snake's Head</em> series, she offers a thoughtful journey for readers who want more than answers: a deeper way of asking.",
       "author.imgAlt": "Portrait of Catarina Kiều",
 
       "series.title": "The Six-Part Series",
-      "series.sub": "A broader exploration of history, symbols, and spiritual beliefs — unfolding across six connected books.",
+      "series.sub": "A broader exploration of history, symbols, and spiritual beliefs - unfolding across six connected books.",
       "series.book1": "Book One",
       "series.book1Title": "Illuminati Snake's Head: Skull & Bones",
-      "series.book1Alt": "Book One — Illuminati Snake's Head: Skull & Bones",
+      "series.book1Alt": "Book One - Illuminati Snake's Head: Skull & Bones",
       "series.book2": "Book Two",
       "series.book3": "Book Three",
       "series.book4": "Book Four",
@@ -72,9 +72,9 @@
       "faq.q2": "Is this book based on proven historical facts?",
       "faq.a2": "The series draws on historical research and symbolism while inviting readers to question, reflect, and form their own understanding.",
       "faq.q3": "Will there be more books in the series?",
-      "faq.a3": "Yes — five additional connected volumes are planned, continuing the broader exploration across history, symbols, and spiritual beliefs.",
+      "faq.a3": "Yes - five additional connected volumes are planned, continuing the broader exploration across history, symbols, and spiritual beliefs.",
       "faq.q4": "Who is the intended reader for this book?",
-      "faq.a4": "Curious readers drawn to history, culture, symbolism, and spiritual inquiry — whether newcomers or seasoned seekers.",
+      "faq.a4": "Curious readers drawn to history, culture, symbolism, and spiritual inquiry - whether newcomers or seasoned seekers.",
 
       "brand.name": "Catarina Kiều",
       "footer.cta": "Begin the Journey Today",
@@ -83,10 +83,10 @@
 
       "contact.label": "Get in Touch",
       "contact.title": "We Welcome Your Message",
-      "contact.lead": "For inquiries about the series, speaking opportunities, press, or reader notes — send a message and we will respond with care.",
+      "contact.lead": "For inquiries about the series, speaking opportunities, press, or reader notes - send a message and we will respond with care.",
       "contact.emailLabel": "Email",
       "contact.replyLabel": "Response Time",
-      "contact.replyText": "Usually within 2–3 business days",
+      "contact.replyText": "Usually within 2-3 business days",
       "contact.topicsLabel": "Best for",
       "contact.topicsText": "Book inquiries, press & collaborations",
       "contact.name": "Full Name",
@@ -99,19 +99,19 @@
       "contact.messagePh": "Write your message here...",
       "contact.send": "Send Message",
       "contact.note": "Your details are used only to reply to this inquiry.",
-      "contact.success": "Thank you. Your message is ready to send — your email app will open next.",
+      "contact.success": "Thank you. Your message is ready to send - your email app will open next.",
       "contact.error": "Please complete all required fields with a valid email.",
       "contact.mailBodyName": "Name:",
       "contact.mailBodyEmail": "Email:",
     },
 
     vi: {
-      "meta.title": "Catarina Kiều — Đầu Rắn Illuminati: Sọ & Xương",
-      "meta.title.home": "Catarina Kiều — Đầu Rắn Illuminati: Sọ & Xương",
-      "meta.title.book": "Về cuốn sách — Catarina Kiều",
-      "meta.title.author": "Về tác giả — Catarina Kiều",
-      "meta.title.series": "Khám phá bộ sách — Catarina Kiều",
-      "meta.title.contact": "Liên hệ — Catarina Kiều",
+      "meta.title": "Catarina Kiều - Đầu Rắn Illuminati: Sọ & Xương",
+      "meta.title.home": "Catarina Kiều - Đầu Rắn Illuminati: Sọ & Xương",
+      "meta.title.book": "Về cuốn sách - Catarina Kiều",
+      "meta.title.author": "Về tác giả - Catarina Kiều",
+      "meta.title.series": "Khám phá bộ sách - Catarina Kiều",
+      "meta.title.contact": "Liên hệ - Catarina Kiều",
       "meta.desc": "Khám phá lịch sử, biểu tượng và tâm linh. Tìm hiểu bộ sách sáu tập của Catarina Kiều.",
 
       "nav.home": "Trang chủ",
@@ -144,19 +144,19 @@
       "featured.label": "Sách nổi bật",
       "featured.title": "Đầu Rắn Illuminati: Sọ & Xương",
       "featured.sub": "Tập Một trong bộ sáu phần",
-      "featured.body": "Sự kết hợp giữa hấp dẫn lịch sử, tường thuật văn hóa và khám phá tâm linh — mời độc giả học hỏi qua một lăng kính khác, được định hình bởi nghiên cứu và góc nhìn cá nhân của tác giả.",
+      "featured.body": "Sự kết hợp giữa hấp dẫn lịch sử, tường thuật văn hóa và khám phá tâm linh - mời độc giả học hỏi qua một lăng kính khác, được định hình bởi nghiên cứu và góc nhìn cá nhân của tác giả.",
       "featured.cta": "Nhận bản sao của bạn",
       "featured.imgAlt": "Bìa trước và bìa sau của Đầu Rắn Illuminati",
 
       "author.title": "Gặp gỡ Catarina Kiều",
-      "author.bio": "Tác giả gốc Việt Catarina Kiều viết tại giao điểm của lịch sử, biểu tượng và hành trình tâm linh. Từ cuộc sống giữa các nền văn hóa, bà khám phá cách bản sắc, tổ tiên và ngôn ngữ thầm lặng của biểu tượng định hình những câu chuyện chúng ta thừa hưởng — và những câu chuyện chúng ta chọn viết lại. Với bộ sách sáu tập <em>Đầu Rắn Illuminati</em>, bà mang đến hành trình suy tư cho độc giả muốn nhiều hơn câu trả lời: một cách hỏi sâu sắc hơn.",
+      "author.bio": "Tác giả gốc Việt Catarina Kiều viết tại giao điểm của lịch sử, biểu tượng và hành trình tâm linh. Từ cuộc sống giữa các nền văn hóa, bà khám phá cách bản sắc, tổ tiên và ngôn ngữ thầm lặng của biểu tượng định hình những câu chuyện chúng ta thừa hưởng - và những câu chuyện chúng ta chọn viết lại. Với bộ sách sáu tập <em>Đầu Rắn Illuminati</em>, bà mang đến hành trình suy tư cho độc giả muốn nhiều hơn câu trả lời: một cách hỏi sâu sắc hơn.",
       "author.imgAlt": "Chân dung Catarina Kiều",
 
       "series.title": "Bộ sách sáu tập",
-      "series.sub": "Cuộc khám phá rộng hơn về lịch sử, biểu tượng và tín ngưỡng tâm linh — trải dài qua sáu cuốn sách liên kết.",
+      "series.sub": "Cuộc khám phá rộng hơn về lịch sử, biểu tượng và tín ngưỡng tâm linh - trải dài qua sáu cuốn sách liên kết.",
       "series.book1": "Tập Một",
       "series.book1Title": "Đầu Rắn Illuminati: Sọ & Xương",
-      "series.book1Alt": "Tập Một — Đầu Rắn Illuminati: Sọ và Xương",
+      "series.book1Alt": "Tập Một - Đầu Rắn Illuminati: Sọ và Xương",
       "series.book2": "Tập Hai",
       "series.book3": "Tập Ba",
       "series.book4": "Tập Bốn",
@@ -177,9 +177,9 @@
       "faq.q2": "Cuốn sách này dựa trên các sự kiện lịch sử đã được chứng minh?",
       "faq.a2": "Bộ sách dựa trên nghiên cứu lịch sử và biểu tượng, đồng thời mời độc giả đặt câu hỏi, suy ngẫm và hình thành hiểu biết của riêng mình.",
       "faq.q3": "Sẽ còn thêm sách trong bộ này chứ?",
-      "faq.a3": "Có — năm tập liên kết nữa đã được lên kế hoạch, tiếp tục cuộc khám phá rộng hơn về lịch sử, biểu tượng và tín ngưỡng tâm linh.",
+      "faq.a3": "Có - năm tập liên kết nữa đã được lên kế hoạch, tiếp tục cuộc khám phá rộng hơn về lịch sử, biểu tượng và tín ngưỡng tâm linh.",
       "faq.q4": "Độc giả mục tiêu của cuốn sách này là ai?",
-      "faq.a4": "Những độc giả tò mò về lịch sử, văn hóa, biểu tượng và tìm hiểu tâm linh — dù mới bắt đầu hay đã lâu năm trên hành trình.",
+      "faq.a4": "Những độc giả tò mò về lịch sử, văn hóa, biểu tượng và tìm hiểu tâm linh - dù mới bắt đầu hay đã lâu năm trên hành trình.",
 
       "brand.name": "Catarina Kiều",
       "footer.cta": "Bắt đầu hành trình hôm nay",
@@ -188,10 +188,10 @@
 
       "contact.label": "Liên hệ",
       "contact.title": "Chúng tôi sẵn sàng nhận tin nhắn của bạn",
-      "contact.lead": "Về thắc mắc bộ sách, cơ hội nói chuyện, báo chí hoặc ghi chú từ độc giả — hãy gửi tin nhắn, chúng tôi sẽ phản hồi tận tình.",
+      "contact.lead": "Về thắc mắc bộ sách, cơ hội nói chuyện, báo chí hoặc ghi chú từ độc giả - hãy gửi tin nhắn, chúng tôi sẽ phản hồi tận tình.",
       "contact.emailLabel": "Thư điện tử",
       "contact.replyLabel": "Thời gian phản hồi",
-      "contact.replyText": "Thường trong 2–3 ngày làm việc",
+      "contact.replyText": "Thường trong 2-3 ngày làm việc",
       "contact.topicsLabel": "Phù hợp cho",
       "contact.topicsText": "Thắc mắc sách, báo chí và hợp tác",
       "contact.name": "Họ và tên",
@@ -204,7 +204,7 @@
       "contact.messagePh": "Viết tin nhắn của bạn tại đây...",
       "contact.send": "Gửi tin nhắn",
       "contact.note": "Thông tin của bạn chỉ được dùng để trả lời yêu cầu này.",
-      "contact.success": "Cảm ơn bạn. Tin nhắn đã sẵn sàng — ứng dụng thư điện tử sẽ mở tiếp theo.",
+      "contact.success": "Cảm ơn bạn. Tin nhắn đã sẵn sàng - ứng dụng thư điện tử sẽ mở tiếp theo.",
       "contact.error": "Vui lòng điền đầy đủ các trường bắt buộc với địa chỉ thư điện tử hợp lệ.",
       "contact.mailBodyName": "Họ tên:",
       "contact.mailBodyEmail": "Thư điện tử:",
@@ -275,9 +275,18 @@
       if (value != null) el.setAttribute("aria-label", value);
     });
 
-    document.querySelectorAll(".lang-btn").forEach((btn) => {
-      btn.classList.toggle("is-active", btn.dataset.lang === lang);
-      btn.setAttribute("aria-pressed", btn.dataset.lang === lang ? "true" : "false");
+    document.querySelectorAll(".lang-option").forEach((btn) => {
+      const active = btn.dataset.lang === lang;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-selected", active ? "true" : "false");
+    });
+
+    document.querySelectorAll(".lang-switch").forEach((wrap) => {
+      wrap.classList.remove("is-open");
+      const toggle = wrap.querySelector(".lang-toggle");
+      const menu = wrap.querySelector(".lang-menu");
+      if (toggle) toggle.setAttribute("aria-expanded", "false");
+      if (menu) menu.hidden = true;
     });
 
     const toggle = document.querySelector(".nav-toggle");
@@ -299,14 +308,47 @@
     document.dispatchEvent(new CustomEvent("site:langchange", { detail: { lang } }));
   };
 
+  const closeAllLangMenus = () => {
+    document.querySelectorAll(".lang-switch").forEach((wrap) => {
+      wrap.classList.remove("is-open");
+      const toggle = wrap.querySelector(".lang-toggle");
+      const menu = wrap.querySelector(".lang-menu");
+      if (toggle) toggle.setAttribute("aria-expanded", "false");
+      if (menu) menu.hidden = true;
+    });
+  };
+
   const init = () => {
     const saved = localStorage.getItem("site-lang");
     const lang = saved === "vi" || saved === "en" ? saved : "en";
 
-    document.querySelectorAll(".lang-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        applyLanguage(btn.dataset.lang);
+    document.querySelectorAll(".lang-switch").forEach((wrap) => {
+      const toggle = wrap.querySelector(".lang-toggle");
+      const menu = wrap.querySelector(".lang-menu");
+      if (!toggle || !menu) return;
+
+      toggle.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const open = toggle.getAttribute("aria-expanded") === "true";
+        closeAllLangMenus();
+        if (!open) {
+          wrap.classList.add("is-open");
+          toggle.setAttribute("aria-expanded", "true");
+          menu.hidden = false;
+        }
       });
+
+      wrap.querySelectorAll(".lang-option").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          applyLanguage(btn.dataset.lang);
+        });
+      });
+    });
+
+    document.addEventListener("click", closeAllLangMenus);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeAllLangMenus();
     });
 
     applyLanguage(lang);

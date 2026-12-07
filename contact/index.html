@@ -3,12 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact — Catarina Kiều</title>
+  <title>Contact - Catarina Kiều</title>
   <meta name="description" content="An exploration of history, symbolism & spirituality. Discover the six-part series by Catarina Kiều." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Cinzel:wght@400;500;600&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=vi2" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Cinzel:wght@500;600&family=Source+Sans+3:wght@400;500;600&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Cinzel:wght@500;600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Cinzel:wght@500;600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="../styles.css?v=lang1" />
 
 </head>
 <body data-page="contact">
@@ -90,14 +92,21 @@
         </a>
       </nav>
 
-      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="lang.label">
-        <svg class="lang-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/>
-          <path d="M3.5 12h17M12 3c2.8 2.6 4.2 5.7 4.2 9s-1.4 6.4-4.2 9c-2.8-2.6-4.2-5.7-4.2-9S9.2 5.6 12 3z" stroke="currentColor" stroke-width="1.5"/>
-        </svg>
-        <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
-        <span class="lang-sep" aria-hidden="true">|</span>
-        <button type="button" class="lang-btn" data-lang="vi" aria-pressed="false">VI</button>
+      <div class="lang-switch">
+        <button type="button" class="lang-toggle" aria-expanded="false" aria-haspopup="listbox" aria-label="Language" data-i18n-aria="lang.label">
+          <svg class="lang-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M3.5 12h17M12 3c2.8 2.6 4.2 5.7 4.2 9s-1.4 6.4-4.2 9c-2.8-2.6-4.2-5.7-4.2-9S9.2 5.6 12 3z" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </button>
+        <ul class="lang-menu" role="listbox" hidden>
+          <li role="none">
+            <button type="button" class="lang-option" data-lang="en" role="option" aria-selected="true">English</button>
+          </li>
+          <li role="none">
+            <button type="button" class="lang-option" data-lang="vi" role="option" aria-selected="false">Tiếng Việt</button>
+          </li>
+        </ul>
       </div>
 
       <a href="../about-the-book/" class="btn btn-nav btn-nav-desktop">
@@ -115,10 +124,10 @@
     <section class="contact-page" aria-labelledby="contact-heading">
       <div class="contact-atmosphere" aria-hidden="true"></div>
       <div class="contact-lotus contact-lotus--left" aria-hidden="true">
-        <img src="../assets/lotus-pink.jpg" alt="" />
+        <img loading="lazy" decoding="async" src="../assets/lotus-pink.webp" alt="" />
       </div>
       <div class="contact-lotus contact-lotus--right" aria-hidden="true">
-        <img src="../assets/lotus-pink.jpg" alt="" />
+        <img loading="lazy" decoding="async" src="../assets/lotus-pink.webp" alt="" />
       </div>
 
       <div class="contact-shell">
@@ -154,7 +163,7 @@
             <p class="section-label" data-i18n="contact.label">Get in Touch</p>
             <h1 id="contact-heading" class="contact-page-title" data-i18n="contact.title">We Welcome Your Message</h1>
             <p class="contact-page-lead" data-i18n="contact.lead">
-              For inquiries about the series, speaking opportunities, press, or reader notes —
+              For inquiries about the series, speaking opportunities, press, or reader notes - 
               send a message and we will respond with care.
             </p>
 
@@ -174,7 +183,7 @@
                 </span>
                 <div>
                   <strong data-i18n="contact.replyLabel">Response Time</strong>
-                  <span data-i18n="contact.replyText">Usually within 2–3 business days</span>
+                  <span data-i18n="contact.replyText">Usually within 2-3 business days</span>
                 </div>
               </li>
               <li>
@@ -222,10 +231,10 @@
     <div class="footer-bg" aria-hidden="true"></div>
 
     <div class="footer-lotus footer-lotus--left" aria-hidden="true">
-      <img src="../assets/lotus-pink.jpg" alt="" />
+      <img loading="lazy" decoding="async" src="../assets/lotus-pink.webp" alt="" />
     </div>
     <div class="footer-lotus footer-lotus--right" aria-hidden="true">
-      <img src="../assets/lotus-pink.jpg" alt="" />
+      <img loading="lazy" decoding="async" src="../assets/lotus-pink.webp" alt="" />
     </div>
 
     <div class="footer-inner">
@@ -277,7 +286,7 @@
     <div class="footer-ornament" aria-hidden="true"></div>
   </footer>
 
-  <script src="../i18n.js?v=vi2"></script>
-  <script src="../script.js?v=contact2"></script>
+  <script src="../i18n.js?v=lang1" defer></script>
+  <script src="../script.js?v=lang1" defer></script>
 </body>
 </html>
