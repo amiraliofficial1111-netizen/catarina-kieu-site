@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+.cursor/
+.claude/
+*.log
+.vscode/
+node_modules/
+.venv/
+__pycache__/
+WhatsApp Image 2026-12-04 at 7.39.05 PM.jpeg
